@@ -1,1 +1,74 @@
 # avelios_case_study
+
+Note: The directory structure below should be followed. **`Data` directory is not provided in this repository.**
+
+```
+.
+├── Data
+│   ├── AveliosCase_DS_BI_Research
+│   │   ├── candidate_package
+│   │   │   ├── DATA_DICTIONARY.md
+│   │   │   ├── README.md
+│   │   │   ├── data
+│   │   │   │   ├── clinical_db
+│   │   │   │   │   ├── allergy.csv
+│   │   │   │   │   ├── condition_code.csv
+│   │   │   │   │   ├── condition_detail.csv
+│   │   │   │   │   ├── condition_entry.csv
+│   │   │   │   │   ├── drug_product.csv
+│   │   │   │   │   ├── medication_admin.csv
+│   │   │   │   │   ├── medication_order.csv
+│   │   │   │   │   ├── surgery.csv
+│   │   │   │   │   ├── surgery_class.csv
+│   │   │   │   │   └── surgery_class_ops.csv
+│   │   │   │   ├── finance_db
+│   │   │   │   │   ├── coded_diagnosis.csv
+│   │   │   │   │   ├── coded_procedure.csv
+│   │   │   │   │   ├── coverage.csv
+│   │   │   │   │   ├── coverage_assignment.csv
+│   │   │   │   │   ├── drg_grouping.csv
+│   │   │   │   │   ├── finance_case.csv
+│   │   │   │   │   ├── finance_case_stay.csv
+│   │   │   │   │   ├── icd_catalog.csv
+│   │   │   │   │   ├── insurer.csv
+│   │   │   │   │   └── ops_catalog.csv
+│   │   │   │   ├── observation_db
+│   │   │   │   │   ├── analyte.csv
+│   │   │   │   │   ├── lab_panel.csv
+│   │   │   │   │   ├── lab_report.csv
+│   │   │   │   │   ├── lab_result.csv
+│   │   │   │   │   ├── obs_parameter.csv
+│   │   │   │   │   └── obs_value.csv
+│   │   │   │   └── registry_db
+│   │   │   │       ├── address.csv
+│   │   │   │       ├── org_unit.csv
+│   │   │   │       ├── org_unit_category.csv
+│   │   │   │       ├── org_unit_external_id.csv
+│   │   │   │       ├── org_unit_parent.csv
+│   │   │   │       ├── person.csv
+│   │   │   │       ├── person_identifier.csv
+│   │   │   │       ├── person_merge.csv
+│   │   │   │       ├── person_name.csv
+│   │   │   │       ├── stay.csv
+│   │   │   │       └── stay_unit_movement.csv
+│   │   │   ├── docker-compose.yml
+│   │   │   ├── load.sh
+│   │   │   └── schema
+│   │   │       ├── 01_registry_db.sql
+│   │   │       ├── 02_clinical_db.sql
+│   │   │       ├── 03_observation_db.sql
+│   │   │       └── 04_finance_db.sql
+│   │   └── case
+│   │       └── Case_DataScience_BI_Research.md
+│   └── AveliosCase_DS_BI_Research.tar.gz
+├── LICENSE
+├── README.md
+├── Source
+│   ├── 01_Integration.ipynb
+│   └── intermediate
+│       ├── dim_person_raw.parquet
+│       ├── fact_condition_active.parquet
+│       ├── fact_finance_case.parquet
+│       ├── fact_stay.parquet
+└── environment.yaml
+```
