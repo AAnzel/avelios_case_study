@@ -1,0 +1,17 @@
+name: avelios_env
+channels:
+  - r
+  - conda-forge
+  - defaults
+dependencies:
+  - scipy
+  - jupyterlab
+  - python=3.12
+  - statsmodels
+  - pandas
+  - matplotlib
+  - plotly
+  - psycopg2
+  - postgresql
+  - duckdb
+  - sqlalchemy
