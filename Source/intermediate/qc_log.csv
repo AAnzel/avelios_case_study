@@ -1,0 +1,12 @@
+check,finding,count,impact,decision
+Duplikate,person.id doppelt,0,Join-Aufblähung,ausschließen
+Duplikate,stay.id doppelt,0,Fallzahl zu hoch,ausschließen
+Duplikate,finance_case.id doppelt,0,Erlös doppelt,ausschließen
+Datums-Plausibilität,Entlassung vor Aufnahme,0,negative Verweildauer,korrigieren/ausschließen
+Datums-Plausibilität,Aufnahme/Entlassung nach Datenstand,0,unvollständige Aufenthalte,markieren
+Datums-Plausibilität,LOS > 365 Tage,0,Ausreißer,markieren
+Referenzielle Integrität,Orphan person_id (clinical),0,Diagnosen ohne Person,markieren
+Referenzielle Integrität,Orphan stay_id (clinical),0,Diagnosen ohne Aufenthalt,markieren
+Referenzielle Integrität,Orphan person_id (finance),0,Fälle ohne Person,markieren
+Finanz-Konsistenz,Stay mit mehreren Finanzfällen,25,Doppelzählung Fallzahl/Erlös,markieren (Split-Fall)
+Finanz-Konsistenz,DRG ohne Bewertungsrelation,0,CMI/Erlös unvollständig,markieren
