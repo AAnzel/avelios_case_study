@@ -1,0 +1,85 @@
+house_name,month,Fallzahl,Ø VWD (Tage),Ø erwartete VWD,VWD-Delta,CMI,Erlös (€)
+Klinik am Hafen,2025-01,34.0,3.77,4.32,-0.55,0.76,84636.16
+Klinik am Hafen,2025-02,36.0,4.36,5.47,-1.11,0.88,94120.32
+Klinik am Hafen,2025-03,31.0,4.06,5.94,-1.88,0.99,88995.2
+Klinik am Hafen,2025-04,36.0,3.78,5.05,-1.26,0.88,101991.68
+Klinik am Hafen,2025-05,46.0,5.11,5.62,-0.5,1.01,176915.2
+Klinik am Hafen,2025-06,42.0,3.82,4.78,-0.96,0.94,138597.76
+Klinik am Hafen,2025-07,33.0,4.32,6.3,-1.98,0.96,90670.72
+Klinik am Hafen,2025-08,36.0,5.1,6.56,-1.46,1.0,120767.36
+Klinik am Hafen,2025-09,46.0,3.85,5.54,-1.69,0.98,140927.36
+Klinik am Hafen,2025-10,44.0,3.36,5.13,-1.77,0.93,121466.24
+Klinik am Hafen,2025-11,30.0,4.71,6.25,-1.53,0.98,96633.6
+Klinik am Hafen,2025-12,48.0,4.66,5.57,-0.91,1.0,160621.44
+Klinik am Hafen,2026-01,40.0,4.65,6.44,-1.79,1.01,126597.24
+Klinik am Hafen,2026-02,30.0,4.75,4.97,-0.22,0.82,95028.78
+Klinik am Hafen,2026-03,35.0,3.94,5.46,-1.51,0.91,109438.56
+Klinik am Hafen,2026-04,33.0,4.02,5.62,-1.59,0.92,102453.12
+Klinik am Hafen,2026-05,38.0,4.17,5.28,-1.11,0.92,123682.02
+Klinik am Hafen,2026-06,46.0,5.03,6.39,-1.36,1.09,175707.84
+Klinik am Hafen,2026-07,43.0,4.54,5.23,-0.68,0.91,143658.9
+Klinik am Hafen,2026-08,41.0,4.68,5.3,-0.62,0.88,122004.96
+Klinik am Hafen,2026-09,34.0,4.1,5.89,-1.79,0.86,79043.58
+Klinikum Nordstadt-Mitte,2025-01,45.0,2.77,4.74,-1.97,0.85,114508.8
+Klinikum Nordstadt-Mitte,2025-02,39.0,6.37,6.55,-0.18,1.11,158569.6
+Klinikum Nordstadt-Mitte,2025-03,41.0,6.62,6.77,-0.15,1.04,148713.6
+Klinikum Nordstadt-Mitte,2025-04,53.0,6.35,7.44,-1.1,1.09,196152.32
+Klinikum Nordstadt-Mitte,2025-05,63.0,6.81,7.72,-0.91,1.21,259598.08
+Klinikum Nordstadt-Mitte,2025-06,51.0,4.98,5.88,-0.9,1.05,165096.96
+Klinikum Nordstadt-Mitte,2025-07,67.0,5.69,7.1,-1.4,1.14,235334.4
+Klinikum Nordstadt-Mitte,2025-08,57.0,4.69,5.92,-1.23,1.07,186901.12
+Klinikum Nordstadt-Mitte,2025-09,52.0,5.64,6.73,-1.09,1.15,201250.56
+Klinikum Nordstadt-Mitte,2025-10,74.0,7.51,7.44,0.07,1.15,328684.16
+Klinikum Nordstadt-Mitte,2025-11,58.0,5.38,6.31,-0.93,1.03,212154.88
+Klinikum Nordstadt-Mitte,2025-12,53.0,5.63,6.84,-1.22,1.08,188464.64
+Klinikum Nordstadt-Mitte,2026-01,60.0,6.5,7.48,-0.98,1.15,255428.88
+Klinikum Nordstadt-Mitte,2026-02,45.0,5.51,6.13,-0.62,1.0,185400.6
+Klinikum Nordstadt-Mitte,2026-03,45.0,4.98,5.35,-0.36,0.91,156391.62
+Klinikum Nordstadt-Mitte,2026-04,59.0,5.38,6.24,-0.86,1.3,264573.54
+Klinikum Nordstadt-Mitte,2026-05,55.0,6.45,7.27,-0.82,1.21,223834.38
+Klinikum Nordstadt-Mitte,2026-06,65.0,6.39,6.66,-0.27,1.09,245908.74
+Klinikum Nordstadt-Mitte,2026-07,51.0,5.22,6.46,-1.24,1.07,202489.98
+Klinikum Nordstadt-Mitte,2026-08,41.0,4.63,5.81,-1.18,0.97,148103.34
+Klinikum Nordstadt-Mitte,2026-09,47.0,4.43,5.84,-1.41,0.9,149646.42
+Kreisklinik Lindenau,2025-01,27.0,6.35,8.03,-1.68,1.0,98667.52
+Kreisklinik Lindenau,2025-02,33.0,6.71,7.4,-0.69,1.04,131022.08
+Kreisklinik Lindenau,2025-03,27.0,5.72,7.9,-2.18,1.09,102587.52
+Kreisklinik Lindenau,2025-04,28.0,6.23,7.5,-1.28,1.04,107215.36
+Kreisklinik Lindenau,2025-05,22.0,5.16,7.07,-1.91,1.04,74771.2
+Kreisklinik Lindenau,2025-06,17.0,5.91,8.34,-2.43,1.08,48545.28
+Kreisklinik Lindenau,2025-07,24.0,7.11,7.64,-0.53,1.08,101696.0
+Kreisklinik Lindenau,2025-08,29.0,7.47,7.22,0.25,1.12,120883.84
+Kreisklinik Lindenau,2025-09,29.0,4.38,5.27,-0.89,0.89,87660.16
+Kreisklinik Lindenau,2025-10,27.0,4.33,5.78,-1.45,0.79,71066.24
+Kreisklinik Lindenau,2025-11,25.0,6.21,6.62,-0.41,0.89,83484.8
+Kreisklinik Lindenau,2025-12,25.0,5.26,6.51,-1.25,0.91,61192.32
+Kreisklinik Lindenau,2026-01,30.0,4.69,5.53,-0.84,0.86,107622.9
+Kreisklinik Lindenau,2026-02,17.0,5.03,5.47,-0.44,0.92,50972.46
+Kreisklinik Lindenau,2026-03,25.0,4.37,5.66,-1.3,0.78,68038.74
+Kreisklinik Lindenau,2026-04,30.0,7.67,7.38,0.29,0.98,108819.48
+Kreisklinik Lindenau,2026-05,27.0,3.4,5.14,-1.74,0.74,65377.62
+Kreisklinik Lindenau,2026-06,17.0,4.54,5.34,-0.8,0.8,51425.22
+Kreisklinik Lindenau,2026-07,28.0,4.82,4.93,-0.11,0.77,74742.36
+Kreisklinik Lindenau,2026-08,23.0,5.17,4.73,0.43,0.86,59325.42
+Kreisklinik Lindenau,2026-09,27.0,4.16,4.6,-0.44,0.75,66218.46
+Stadtkrankenhaus Birkenfeld,2025-01,15.0,5.71,5.4,0.31,0.92,45485.44
+Stadtkrankenhaus Birkenfeld,2025-02,15.0,7.06,7.8,-0.74,1.13,60950.4
+Stadtkrankenhaus Birkenfeld,2025-03,23.0,7.03,7.46,-0.43,1.16,103953.92
+Stadtkrankenhaus Birkenfeld,2025-04,15.0,12.01,10.49,1.52,1.37,73642.24
+Stadtkrankenhaus Birkenfeld,2025-05,18.0,10.78,7.6,3.18,1.11,69713.28
+Stadtkrankenhaus Birkenfeld,2025-06,18.0,5.11,6.01,-0.91,0.85,53038.72
+Stadtkrankenhaus Birkenfeld,2025-07,25.0,5.29,6.31,-1.02,0.94,88842.88
+Stadtkrankenhaus Birkenfeld,2025-08,24.0,9.01,7.57,1.44,1.18,121712.64
+Stadtkrankenhaus Birkenfeld,2025-09,20.0,8.61,8.02,0.59,1.25,78525.44
+Stadtkrankenhaus Birkenfeld,2025-10,25.0,5.27,6.67,-1.4,1.1,93744.0
+Stadtkrankenhaus Birkenfeld,2025-11,12.0,16.36,8.47,7.89,1.91,93976.96
+Stadtkrankenhaus Birkenfeld,2025-12,24.0,7.34,8.28,-0.94,1.24,111511.68
+Stadtkrankenhaus Birkenfeld,2026-01,22.0,7.14,8.19,-1.05,1.17,86176.86
+Stadtkrankenhaus Birkenfeld,2026-02,22.0,4.6,5.96,-1.35,0.94,73758.3
+Stadtkrankenhaus Birkenfeld,2026-03,20.0,7.03,7.33,-0.31,1.07,79117.5
+Stadtkrankenhaus Birkenfeld,2026-04,21.0,5.92,7.18,-1.25,1.11,82189.8
+Stadtkrankenhaus Birkenfeld,2026-05,22.0,7.66,7.11,0.55,1.13,78170.4
+Stadtkrankenhaus Birkenfeld,2026-06,21.0,8.9,7.67,1.23,1.12,98193.48
+Stadtkrankenhaus Birkenfeld,2026-07,21.0,7.39,8.37,-0.97,1.27,93901.5
+Stadtkrankenhaus Birkenfeld,2026-08,26.0,5.26,6.33,-1.07,1.02,98576.94
+Stadtkrankenhaus Birkenfeld,2026-09,21.0,4.44,7.34,-2.9,1.07,69457.08
