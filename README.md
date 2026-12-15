@@ -65,10 +65,31 @@ Note: The directory structure below should be followed. **`Data` directory is no
 ├── README.md
 ├── Source
 │   ├── 01_Integration.ipynb
-│   └── intermediate
-│       ├── dim_person_raw.parquet
-│       ├── fact_condition_active.parquet
-│       ├── fact_finance_case.parquet
-│       ├── fact_stay.parquet
+│   ├── 02_Data_Quality.ipynb
+│   ├── 03_Monthly_Report.ipynb
+│   ├── 04_Research.ipynb
+│   ├── 05_FHIR_Export.ipynb
+│   ├── intermediate
+│   │   ├── dim_person_raw.parquet
+│   │   ├── fact_condition_active.parquet
+│   │   ├── fact_finance_case.parquet
+│   │   ├── fact_stay.parquet
+│   │   ├── hf_cohort.parquet
+│   │   ├── monatsbericht.png
+│   │   ├── qc_log.csv
+│   │   ├── report_dept_monthly.csv
+│   │   └── report_house_monthly.csv
+│   ├── output
+│   │   └── fhir
+│   │       ├── Condition.ndjson
+│   │       ├── Encounter.ndjson
+│   │       ├── Observation.ndjson
+│   │       ├── Organization.ndjson
+│   │       ├── Patient.ndjson
+│   │       ├── Procedure.ndjson
+│   │       └── bundle.json
+│   ├── tools
+│   │   └── validator_cli.jar
+│   └── validation-report.xml
 └── environment.yaml
 ```
