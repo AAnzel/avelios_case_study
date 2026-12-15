@@ -1,0 +1,4 @@
+{"resourceType": "Organization", "id": "org-2ba05cf2772dddd0", "identifier": [{"system": "http://fhir.de/NamingSystem/arge-ik/iknr", "value": "260100011"}], "name": "Klinikum Nordstadt-Mitte"}
+{"resourceType": "Organization", "id": "org-0e71876f35e668d5", "identifier": [{"system": "http://fhir.de/NamingSystem/arge-ik/iknr", "value": "260100022"}], "name": "Klinik am Hafen"}
+{"resourceType": "Organization", "id": "org-ca9940228532e1f8", "identifier": [{"system": "http://fhir.de/NamingSystem/arge-ik/iknr", "value": "260100033"}], "name": "Kreisklinik Lindenau"}
+{"resourceType": "Organization", "id": "org-3ef3c67de5c3758f", "identifier": [{"system": "http://fhir.de/NamingSystem/arge-ik/iknr", "value": "260100044"}], "name": "Stadtkrankenhaus Birkenfeld"}
