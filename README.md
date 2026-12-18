@@ -1,5 +1,8 @@
 # avelios_case_study
 
+
+## General Info
+
 Note: The directory structure below should be followed. **`Data` directory is not provided in this repository.**
 
 ```
@@ -93,3 +96,17 @@ Note: The directory structure below should be followed. **`Data` directory is no
 │   └── validation-report.xml
 └── environment.yaml
 ```
+
+
+## How to run
+
+```bash
+git clone git@github.com:AAnzel/avelios_case_study.git
+cd avelios_case_study/
+conda env create -f environment.yml
+conda activate avelios_env
+cd Source/
+jupyter-lab
+```
+
+The user should then run each notebook individually to reproduce the results. The data must be provided separately, as it is not included in this repository. Before running the notebooks, the Docker container should be running and exposing the databases.
